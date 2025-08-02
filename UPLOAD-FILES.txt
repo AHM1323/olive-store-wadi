@@ -1,0 +1,48 @@
+📁 قائمة الملفات المطلوبة للرفع على الاستضافة
+=================================================
+
+✅ الملفات والمجلدات التي يجب رفعها:
+
+📁 api/
+   ├── cart.php
+   ├── orders.php
+   ├── products.php
+   └── reviews.php
+
+📁 config/
+   └── database.php
+
+📁 public/
+   ├── admin.html
+   ├── index.html
+   ├── script.js
+   └── styles.css
+
+📁 setup/
+   └── create_database.php
+
+📄 .htaccess
+📄 index.php
+📄 deploy.php
+📄 server-config.php
+📄 check-ready.php
+📄 test-deployment.php
+
+❌ الملفات التي لا تحتاج لرفعها:
+- server.js (خاص بالتطوير المحلي)
+- package.json (خاص بـ Node.js)
+- README.md (ملف توثيق)
+- START-HERE.md (دليل النشر)
+- DEPLOY-QUICK.md (دليل سريع)
+- deployment-guide.md (دليل مفصل)
+- .env.example (مثال فقط)
+- composer.json (اختياري)
+- Procfile (خاص بـ Heroku)
+
+🎯 خطوات الرفع:
+1. حدد جميع الملفات والمجلدات المذكورة أعلاه
+2. ارفعها إلى مجلد public_html في استضافتك
+3. تأكد من الحفاظ على هيكل المجلدات
+4. زر yoursite.com/deploy.php لإكمال الإعداد
+
+💡 نصيحة: استخدم File Manager في لوحة التحكم لرفع الملفات

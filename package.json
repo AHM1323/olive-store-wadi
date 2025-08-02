@@ -1,0 +1,42 @@
+{
+  "name": "متجر-إلكتروني-متكامل",
+  "version": "1.0.0",
+  "description": "متجر إلكتروني حديث مبني بـ PHP و MySQL مع واجهة مستخدم جميلة ومتجاوبة",
+  "main": "index.php",
+  "scripts": {
+    "start": "php -S localhost:8080 -t .",
+    "dev": "node server.js",
+    "dev:php": "php -S localhost:8080 -t .",
+    "dev:node": "node server.js",
+    "test": "php test-deployment.php",
+    "deploy": "php deploy.php",
+    "config": "php server-config.php",
+    "setup": "php setup/create_database.php",
+    "build": "echo 'Ready for production deployment'"
+  },
+  "keywords": [
+    "ecommerce",
+    "php",
+    "mysql",
+    "متجر",
+    "تسوق",
+    "عربي",
+    "responsive",
+    "api",
+    "database"
+  ],
+  "author": "مطور الموقع",
+  "license": "MIT",
+  "engines": {
+    "php": ">=7.4.0",
+    "node": "18.x"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/store-project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/store-project/issues"
+  },
+  "homepage": "https://github.com/username/store-project#readme"
+}

@@ -1,0 +1,16 @@
+{
+    "name": "al-agamy/online-store",
+    "description": "متجر إلكتروني متكامل مع PHP و MySQL",
+    "type": "project",
+    "require": {
+        "php": "^7.4|^8.0"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Al-agamy",
+            "email": "developer@example.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
